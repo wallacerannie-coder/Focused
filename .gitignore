@@ -1,1 +1,40 @@
+# Caches
 .cache/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Compiled / bytecode
+*.pyc
+*.pyo
+
+# Packaging / build artifacts
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Environment / secrets
+.env
+
+# IDEs / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Local honeypot event export and database
+events.jsonl
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
